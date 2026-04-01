@@ -16,7 +16,7 @@
     "marked": "0.3.6",
     "jsonwebtoken": "8.4.0",
     "serialize-javascript": "2.1.0",
-    "node-fetch": "2.6.0",
+    "node-fetch": "3.3.2",
     "minimist": "1.2.0",
     "handlebars": "4.5.2",
     "tar": "4.4.8",
